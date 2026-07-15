@@ -1,0 +1,80 @@
+body {
+  background: linear-gradient(270deg, #328ce6, #040669);
+}
+
+#signup {
+  width: 400px;
+  height: 500px;
+  background: linear-gradient(180deg, #1c92d2, #040669);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-sizing: border-box;
+  padding: 70px 30px;
+  border: 1px solid #0c0b0b;
+  box-shadow: 5px 15px 25px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+}
+
+#signup #signup-fieldset legend {
+  font-size: 30px;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#signup #signup-fieldset {
+  height: 95%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  border: none;
+}
+
+#signup #signup-fieldset input {
+  width: 90%;
+  height: 25px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+ 
+}
+
+#signup #signup-fieldset label {
+  color: #fff;
+  font-size: 23px;
+  margin-bottom: 5px;
+}
+#one, #two,#three{
+    display: flex;
+    justify-content: space-around;
+    input{
+        margin-left: 10px;
+    }
+}
+#two input{
+   margin-left: 45px;
+}
+button {
+  width: 100px;
+  height: 30px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  background-color: #fff;
+  color: #040669;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #8d8ed4;
+  color: #fff;
+  width: 110px;
+  transition: 0.5s;
+  
+  
+}
